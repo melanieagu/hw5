@@ -33,7 +33,7 @@ SearchResult Search::findShipwreck()
   std::set<Entry> candidates; 
   std::vector<long long> scores(count,0);
 
-  const long long signalWeight = 2000;
+  const long long signalWeight = 20000;
 
   auto calculateScore = [&](int robot) -> long long 
   {
